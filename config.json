@@ -1,0 +1,16 @@
+{
+  "input_source": "default",
+  "output_sink": "console",
+  "enable_cache": true,
+  "operations": ["normalize", "filter"],
+  "filter_threshold": 1,
+  "batch_size": 100,
+  "transformation_rules": [
+    {
+      "type": "math",
+      "operation": "multiply",
+      "value": 10
+    }
+  ],
+  "random_transform": false
+}
